@@ -20,7 +20,7 @@ description: "Scriptor is a minimal, clean, modern & responsive Jekyll theme for
 # The base hostname & protocol of your site for where absolute urls are needed.
 # url: "https://scriptor-jekyll.netlify.com"
 
-baseurl: "/portfolio"
+baseurl: ""
 
 url: "https://yatyichungsunny.github.io"
 
